@@ -1,0 +1,17 @@
+{
+  "name": "webrtc-demo",
+  "version": "1.0.0",
+  "description": "A minimal WebRTC peer-to-peer demo with: - WebSocket signaling server - Offer/Answer SDP exchange - Trickle ICE candidate exchange - Candidate buffering (handles race condition where ICE arrives before remote description)",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
