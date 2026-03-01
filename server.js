@@ -1,12 +1,3 @@
-// server.js
-// Simple WebSocket signaling server for 2 peers per room.
-//
-// Run:
-//   npm init -y
-//   npm i ws
-//   node server.js
-//
-// Then open http://localhost:8080 in 2 browser tabs.
 
 const http = require("http");
 const fs = require("fs");
